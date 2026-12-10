@@ -337,7 +337,7 @@ by tool.
 The instructions the AI follows live in **`docs/ROUTINE.md`** in this folder —
 it's the single source of truth, so you never have to update the assistant
 itself. This repo also includes common starter files (`AGENTS.md`, `CLAUDE.md`,
-`GEMINI.md`, `QWEN.md`, `HERMES.md`, Copilot/Cursor/Cline/Roo/Continue rules,
+`QWEN.md`, `HERMES.md`, Copilot/Cursor/Cline/Roo/Continue rules,
 and more) so most AI IDEs can find the same project guidance automatically.
 See `docs/AI_IDE_SUPPORT.md` for the full list.
 

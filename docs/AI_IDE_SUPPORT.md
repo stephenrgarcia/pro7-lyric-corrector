@@ -6,13 +6,12 @@ short and point them back to `AGENTS.md` so rules do not drift.
 
 ## Canonical source
 
-- `AGENTS.md` - shared project rules for agents and developers.
+- `AGENTS.md` - shared project rules for agents and developers (read directly by Codex, Gemini / Antigravity, and other `AGENTS.md`-aware tools).
 
 ## Root-level starters
 
 - `AGENT.md` - singular fallback for assistants that look for it.
-- `CLAUDE.md` - Claude Code.
-- `GEMINI.md` - Gemini CLI / Gemini Code Assist workflows.
+- `CLAUDE.md` - Claude Code (`@AGENTS.md`).
 - `QWEN.md` - Qwen Code.
 - `HERMES.md` - Hermes-compatible workflows that scan this filename.
 - `CONVENTIONS.md` - convention-file fallback used by some coding assistants.

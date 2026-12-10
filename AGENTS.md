@@ -1,10 +1,11 @@
 # AGENTS.md
 
 Project orientation for AI coding assistants and developers.
-This is the canonical repository guide. Tool-specific starter files such as
-`CLAUDE.md`, `GEMINI.md`, `QWEN.md`, `HERMES.md`, Copilot, Cursor, Cline, Roo,
-Continue, Junie, Kiro, Devin, Windsurf, Firebase Studio, and OpenHands adapters
-all point back here. Read this file before changing anything.
+This is the canonical repository guide (Gemini / Antigravity and Codex read it
+directly). Tool-specific starter files such as `CLAUDE.md`, `QWEN.md`,
+`HERMES.md`, Copilot, Cursor, Cline, Roo, Continue, Junie, Kiro, Devin,
+Windsurf, Firebase Studio, and OpenHands adapters all point back here. Read this
+file before changing anything.
 
 `pro7_lyric_corrector` — a one-time or always-on ProPresenter 7 worship-lyric
 autocorrector for macOS and Windows, scoped to the **Songs** library. Pure
@@ -24,11 +25,13 @@ Python 3 standard library, **zero dependencies**.
    Windows Task Scheduler task).
 2. **AI pass** (optional): the deterministic engine *flags* ambiguous casing it
    can't decide; `ai-batch` emits those songs as JSON, an assistant following
-   `docs/ROUTINE.md` proposes fixes, and `ai-batch --apply` validates and writes
-   them through the same safe pipeline.
+   `docs/ROUTINE.md` proposes fixes, and proposals are applied only through
+   `python3 pro7_lyric_corrector.py ai-batch --apply ...`, which validates and
+   writes them through the same safe pipeline.
 
 ## Essentials
-- Run tests: `python3 tests/run_tests.py` (no pytest; pure stdlib).
+- Run tests: `python3 tests/run_tests.py` after code, parser, rules, or
+  write-path changes (no pytest; pure stdlib).
 - Use Python 3 (`/usr/bin/python3` on macOS; `py`/`python` on Windows). Never
   add a pip dependency — keep it dependency-free.
 - Entry point: `pro7_lyric_corrector.py`. Package: `pro7corrector/`.
@@ -104,3 +107,17 @@ needs different front matter or file placement.
 ## Shared context
 
 Shared skills come from `agent-skills` (installed per machine); before coding work, use its `engineering-route` skill. Stephen's home repo is `aios`.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues on `stephenrgarcia/pro7-lyric-corrector` (`gh` CLI). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` plus `docs/adr/`. See `docs/agents/domain.md`.
